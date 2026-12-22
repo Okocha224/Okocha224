@@ -13,10 +13,10 @@
 
 ### Compétences
 
-`Réseaux` OSI · TCP/IP · VLAN · OSPF · BGP · NAT · VPN · HSRP/VRRP
-`Sécurité` Fortigate / NGFW · ACL · segmentation · IAM / MFA · EBIOS RM · MITRE ATT&CK
-`Systèmes` Linux (Debian) · Windows · Active Directory · TrueNAS · VirtualBox · EVE-NG
-`Code` Python · Bash · SQL · JavaScript · Node.js
+- **Réseaux** : OSI · TCP/IP · VLAN · OSPF · BGP · NAT · VPN · HSRP/VRRP
+- **Sécurité** : Fortigate / NGFW · ACL · segmentation · IAM / MFA · EBIOS RM · MITRE ATT&CK
+- **Systèmes** : Linux (Debian) · Windows · Active Directory · TrueNAS · VirtualBox · EVE-NG
+- **Code** : Python · Bash · SQL · JavaScript · Node.js
 
 ### Certifications
 
